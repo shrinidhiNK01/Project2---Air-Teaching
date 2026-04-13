@@ -1,0 +1,20 @@
+Terminal 1: Run the Backend (FastAPI)
+Open a new Command Prompt (CMD) window, copy and paste these commands one by one, and press Enter:
+
+cmd
+cd d:\BRO\Project\AIR-WRITING\backend
+python -m venv venv
+venv\Scripts\activate.bat
+pip install -r requirements.txt
+python -m uvicorn main:app --reload --port 8000
+(Leave this terminal window open and running)
+
+Terminal 2: Run the Frontend (Next.js)
+Open a second Command Prompt (CMD) window, copy and paste these commands, and press Enter:
+
+cmd
+cd d:\BRO\Project\AIR-WRITING\frontend
+npm install
+npm run dev
+Once the Next.js setup completes, open your web browser and go to http://localhost:3000 to use the application!
+

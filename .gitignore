@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Next.js
+.next/
+out/
+build/
+
+# Fastapi / Media
+backend/recordings/
+*.webm
+*.mp4
+
+# Environment
+.env
+.env.local
+
+# OS Files
+.DS_Store
+Thumbs.db
